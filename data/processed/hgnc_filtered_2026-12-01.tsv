@@ -375,10 +375,10 @@ HGNC:4396	GNB1	G protein subunit beta 1	2782	ENSG00000078369	P62873	139380	prote
 HGNC:4397	GNB1L	G protein subunit beta 1 like	54584	ENSG00000185838	Q9BYB4	610778	protein-coding gene		GY2|WDR14
 HGNC:4399	RACK1	receptor for activated C kinase 1	10399	ENSG00000204628	P63244	176981	protein-coding gene	GNB2L1	Gnb2-rs1|H12.3
 HGNC:4419	GNRH1	gonadotropin releasing hormone 1	2796	ENSG00000147437	P01148	152760	protein-coding gene	GRH|GNRH|LHRH	LNRH
-HGNC:4439	GP1BA	glycoprotein Ib platelet subunit alpha	2811	ENSG00000185245	P07359	606672	protein-coding gene	GP1B	HPA-2|CD42b|GPIbalpha
-HGNC:4440	GP1BB	glycoprotein Ib platelet subunit beta	2812	ENSG00000203618	P13224	138720	protein-coding gene		CD42c|GPIbbeta
-HGNC:4443	GP5	glycoprotein V platelet	2814	ENSG00000178732	P40197	173511	protein-coding gene		CD42d
-HGNC:4444	GP9	glycoprotein IX platelet	2815	ENSG00000169704	P14770	173515	protein-coding gene		CD42a|GPIX
+HGNC:4439	GP1BA	glycoprotein platelet surface receptor subunit Ib alpha	2811	ENSG00000185245	P07359	606672	protein-coding gene	GP1B	HPA-2|CD42b|GPIbalpha
+HGNC:4440	GP1BB	glycoprotein platelet surface receptor subunit Ib beta	2812	ENSG00000203618	P13224	138720	protein-coding gene		GPIBB|CD42c|GPIbbeta
+HGNC:4443	GP5	glycoprotein platelet surface receptor subunit V	2814	ENSG00000178732	P40197	173511	protein-coding gene		GPV|CD42d
+HGNC:4444	GP9	glycoprotein platelet surface receptor subunit IX	2815	ENSG00000169704	P14770	173515	protein-coding gene		CD42a|GPIX
 HGNC:4449	GPC1	glypican 1	2817	ENSG00000063660	P35052	600395	protein-coding gene		glypican
 HGNC:4469	GPR15	G protein-coupled receptor 15	2838	ENSG00000154165	P49685	601166	protein-coding gene		
 HGNC:4492	GPR35	G protein-coupled receptor 35	2859	ENSG00000178623	Q9HC97	602646	protein-coding gene		
